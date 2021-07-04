@@ -61,5 +61,16 @@
 ## **実行シーン**
 <a href="https://gyazo.com/c3ed8c6146ca037ae94fdd7b7fd2289a"><img src="https://i.gyazo.com/c3ed8c6146ca037ae94fdd7b7fd2289a.gif" alt="Image from Gyazo" width="500"/></a>       
 ## **明日の実装内容**
-・コンボシステムの導入準備     
+・コンボシステムの導入準備 
+
+***
+# 八日目　HPゲージの仮実装
+・プレイヤーのHPがゲージ管理になるように処理を変更しました。      
+
+## **実行シーン**
+<a href="https://gyazo.com/cf43643ad7e4dc7a89054da252401ad9"><img src="https://i.gyazo.com/cf43643ad7e4dc7a89054da252401ad9.gif" alt="Image from Gyazo" width="500"/></a>  
+## **問題点**
+・敵と接触したときに敵のポリゴンが見えてしまう        
+## **明日の実装内容**
+・敵との接触判定の修正    
 
