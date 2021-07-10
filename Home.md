@@ -91,5 +91,15 @@
 <a href="https://gyazo.com/b73688165133e8c5ce887950e144d905"><img src="https://i.gyazo.com/b73688165133e8c5ce887950e144d905.gif" alt="Image from Gyazo" width="500"/></a>  
         
 ## **明日の実装内容**
-・敵との接触判定の修正    
+・敵との接触判定の修正
+
+***
+# 十日目　MeshCutの修正
+・プレイヤーがマウスドラッグした方向にオブジェクトをカット出来るようになりました。      
+
+## **実行シーン**
+<a href="https://gyazo.com/53009076ea676801d01599c0ed429dc3"><img src="https://i.gyazo.com/53009076ea676801d01599c0ed429dc3.gif" alt="Image from Gyazo" width="500"/></a>  
+        
+## **明日の実装内容**
+・プレイヤーのダメージを受ける部分の処理の修正    
 
