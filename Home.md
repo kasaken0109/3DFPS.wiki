@@ -101,5 +101,14 @@
 <a href="https://gyazo.com/53009076ea676801d01599c0ed429dc3"><img src="https://i.gyazo.com/53009076ea676801d01599c0ed429dc3.gif" alt="Image from Gyazo" width="500"/></a>  
         
 ## **明日の実装内容**
-・プレイヤーのダメージを受ける部分の処理の修正    
+・プレイヤーのダメージを受ける部分の処理の修正 
+
+***
+# 十一日目　プレイヤーダメージ箇所の処理の修正
+・敵の攻撃に当たったときにのみプレイヤーにダメージが加わるようになりました。  
+## **実行シーン**      
+<a href="https://gyazo.com/d7b33fe195e9c5accc69b1c8370a2d7d"><img src="https://i.gyazo.com/d7b33fe195e9c5accc69b1c8370a2d7d.gif" alt="Image from Gyazo" width="500""/></a>   
+        
+## **明日の実装内容**
+・敵AI部分の処理の修正   
 
