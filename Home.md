@@ -110,5 +110,15 @@
 <a href="https://gyazo.com/d7b33fe195e9c5accc69b1c8370a2d7d"><img src="https://i.gyazo.com/d7b33fe195e9c5accc69b1c8370a2d7d.gif" alt="Image from Gyazo" width="500""/></a>   
         
 ## **明日の実装内容**
-・敵AI部分の処理の修正   
+・敵AI部分の処理の修正
+
+***
+# 十二日目　敵AI部分の処理の修正、加速エフェクトの実装
+・敵の行動するAIをStateMachineで作成し直しました。  
+・プレイヤーが走るときに風を切るエフェクトが発生するように機能を実装しました。  
+## **実行シーン**      
+[こちら](https://www.youtube.com/watch?v=2rr6kND5iTc)   
+        
+## **明日の実装内容**
+・キャラクターのアクション推移の修正   
 
